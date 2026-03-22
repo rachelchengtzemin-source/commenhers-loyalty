@@ -1,0 +1,18 @@
+{
+  "name": "commenhers-loyalty-app",
+  "version": "1.0.0",
+  "description": "Partner loyalty app with Node server and SQLite database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build:client": "cd client && npm install && npm run build",
+    "build:netlify": "cd client && npm install && npm run build:netlify",
+    "dev:client": "cd client && npm run dev"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}

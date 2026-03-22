@@ -1,0 +1,194 @@
+/* Commenhers-inspired: https://commenhers.com/workshop/ – warm, earthy, sustainable */
+:root {
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+
+  --cream: #f8f5ef;
+  --cream-dark: #ebe6dc;
+  --white: #ffffff;
+  --text: #2c2825;
+  --text-muted: #6b6560;
+
+  --green: #3d7c47;
+  --green-dark: #2a5a32;
+  --green-light: #5a9c64;
+  --sage: #87a96b;
+  --mint: #c5e0b4;
+
+  --terracotta: #c9704a;
+  --terracotta-light: #e8a88a;
+  --gold: #c9a227;
+  --gold-light: #e8d48a;
+
+  --shadow: 0 4px 20px rgba(44, 40, 37, 0.08);
+  --shadow-lg: 0 12px 40px rgba(44, 40, 37, 0.12);
+  --radius: 16px;
+  --radius-sm: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--green-dark);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: min(100% - 2rem, 1100px);
+  margin-inline: auto;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+}
+.btn:active {
+  transform: translateY(1px);
+}
+.btn--primary {
+  background: linear-gradient(135deg, var(--green), var(--green-dark));
+  color: white;
+  box-shadow: 0 4px 14px rgba(61, 124, 71, 0.35);
+}
+.btn--primary:hover {
+  box-shadow: 0 6px 20px rgba(61, 124, 71, 0.4);
+}
+.btn--secondary {
+  background: var(--white);
+  color: var(--green-dark);
+  border: 2px solid var(--green);
+}
+.btn--secondary:hover {
+  background: var(--mint);
+  border-color: var(--green-light);
+}
+.btn--ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--cream-dark);
+}
+.btn--ghost:hover {
+  background: var(--cream-dark);
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Cards – Commenhers workshop / testimonial style */
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  border: 1px solid rgba(44, 40, 37, 0.06);
+}
+.card--highlight {
+  background: linear-gradient(160deg, var(--white) 0%, var(--mint) 120%);
+  border-color: var(--green-light);
+}
+.card--warm {
+  background: linear-gradient(160deg, var(--white) 0%, var(--terracotta-light) 100%);
+  border-color: rgba(201, 112, 74, 0.3);
+}
+
+/* Badges & chips */
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-radius: 999px;
+  background: rgba(61, 124, 71, 0.12);
+  color: var(--green-dark);
+}
+.chip {
+  display: inline-block;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.8125rem;
+  border-radius: 999px;
+  background: var(--cream-dark);
+  color: var(--text-muted);
+}
+.chip--accent {
+  background: rgba(61, 124, 71, 0.15);
+  color: var(--green-dark);
+}
+
+/* Form */
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  border: 2px solid var(--cream-dark);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+  transition: border-color 0.2s ease;
+}
+.input:focus {
+  outline: none;
+  border-color: var(--green);
+}
+.field-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin-bottom: 0.35rem;
+  color: var(--text);
+}
+.field-hint {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+}
+
+/* Section titles – like Commenhers "Workshops and Talks" */
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  color: var(--text);
+  margin: 0 0 0.5rem;
+}
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin: 0 0 1.5rem;
+  max-width: 60ch;
+}
